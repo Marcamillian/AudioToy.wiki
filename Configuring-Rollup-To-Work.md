@@ -16,3 +16,5 @@
 - separate out the Sound class into its own file (using ES Module syntax to export)
 - add to `src/main.js` to import new sound class & use Sound class
 
+## 3) Include stampit library (npm package)
+- using [this guide](https://rollupjs.org/guide/en/#with-npm-packages)
