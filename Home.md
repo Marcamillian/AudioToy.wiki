@@ -4,4 +4,4 @@
 - Learn to use [rollup](https://rollupjs.org/)
 
 # Progress
-- Configuring Rollup to work
+- ✅ Configuring Rollup to work
