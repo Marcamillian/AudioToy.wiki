@@ -1,0 +1,19 @@
+# Designing AudioToy
+
+
+## What do I want it to do
+- Act as a simple tracker
+  - Add notes to a looping timeline
+
+## Structures for this
+
+### Sounds on a timeline
+
+Timeline has slots
+  - put an audio instance into a slot
+
+### Channels 
+Channel for each type of sound
+  - channel has a sound quality
+  - channel has a list of timings to repeat that sound
+
