@@ -5,4 +5,5 @@
 
 # Progress
 - ✅ Configuring Rollup to work [wiki page](https://github.com/Marcamillian/AudioToy/wiki/Configuring-Rollup-To-Work)
+- ⬜ Player object with configurable patterns [wiki page](https://github.com/Marcamillian/AudioToy/wiki/player-object)
 - ⬜ Designing how audioToy will look/work
